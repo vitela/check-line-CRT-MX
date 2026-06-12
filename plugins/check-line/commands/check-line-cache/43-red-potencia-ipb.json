@@ -1,0 +1,9 @@
+{
+  "name": "Red Potencia/Internet para el Bienestar",
+  "url": "https://internetbienestar.net/lineasvinculadas",
+  "method": "redirect",
+  "redirect_to": "https://rnu.altanredes.com/consulta",
+  "note": "Mismo grupo Edilar que Red Potencia (42); el enlace 'Consultar mis líneas' va a rnu.altanredes.com/consulta (plataforma compartida Altán/Red Compartida, ya cubierta en 01/08/42). Mismo resultado: NEGATIVA para este CURP.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

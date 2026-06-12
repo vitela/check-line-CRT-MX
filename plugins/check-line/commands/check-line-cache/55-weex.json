@@ -1,0 +1,14 @@
+{
+  "name": "Weex",
+  "url": "https://weex.mx/consultalineas.html",
+  "method": "form",
+  "form": {
+    "method_selector": "button \"CURP\" (ya seleccionado por defecto, también hay PASAPORTE/RFC)",
+    "curp_selector": "textbox \"CURP (18 caracteres)\"",
+    "submit_selector": "button:has-text(\"Consultar\")",
+    "negative_text": "No se encontraron líneas asociadas a este CURP.",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

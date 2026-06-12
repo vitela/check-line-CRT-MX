@@ -1,0 +1,15 @@
+{
+  "name": "Telefónica Movistar",
+  "url": "https://www.movistar.com.mx/consulta-tu-linea",
+  "method": "form",
+  "form": {
+    "tipo_documento_selector": "combobox[name=\"Tipo de documento:\"] -> \"CURP\"",
+    "curp_selector": "textbox (siguiente al combobox de tipo de documento)",
+    "captcha_note": "reCAPTCHA checkbox 'No soy un robot' visible junto al botón de envío.",
+    "requires_manual_captcha": true,
+    "submit_selector": "button:has-text(\"Consultar mis líneas\")",
+    "result": "Tras intentar enviar (resolviendo el captcha manualmente), la página mostró 'Página en mantenimiento'."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "broken"
+}

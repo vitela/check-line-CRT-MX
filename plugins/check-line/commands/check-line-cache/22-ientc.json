@@ -1,0 +1,8 @@
+{
+  "name": "IENTC",
+  "url": "https://movilidad.ientc.net/vinculatulinea",
+  "method": "blocked",
+  "blocked_reason": "El botón 'Portal de consulta' enlaza a http://vinculacion-consulta.ientc.net/, dominio que no resuelve (ERR_NAME_NOT_RESOLVED). Portal de consulta inaccesible/roto.",
+  "last_checked": "2026-06-11",
+  "last_status": "broken"
+}

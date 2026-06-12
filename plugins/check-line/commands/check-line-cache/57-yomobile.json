@@ -1,0 +1,13 @@
+{
+  "name": "Yo mobile",
+  "url": "https://mx.yomobile.com/consulta",
+  "method": "form",
+  "form": {
+    "curp_selector": "textbox \"CURP\"",
+    "submit_selector": "button:has-text(\"Consulta tus líneas\")",
+    "negative_text": "No se encontraron líneas para esta CURP. / No hay líneas telefónicas asociadas a este número de identificación personal.",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

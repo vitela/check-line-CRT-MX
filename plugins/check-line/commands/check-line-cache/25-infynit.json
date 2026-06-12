@@ -1,0 +1,9 @@
+{
+  "name": "Infynit",
+  "url": "https://vinculate.infynit.mx/",
+  "method": "blocked",
+  "blocked_reason": "Mismo template que Igou Telecom (24-igou.json): el flujo principal solo permite consultar por número de línea (MSISDN de 10 dígitos), no por CURP. La única opción con CURP es 'Ejercer Derechos ARCO' -> 'Acceso', solicitud formal con plazo de 20 días hábiles.",
+  "note": "Template compartido 'Vinculación de Línea Móvil' (figou/infynit), verificar si se repite en otras marcas.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

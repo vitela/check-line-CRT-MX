@@ -1,0 +1,17 @@
+{
+  "name": "Telcel",
+  "url": "https://registro.telcel.com/vinculatulinea",
+  "method": "form",
+  "form": {
+    "entry_button": "button:has-text(\"Consulta tus líneas\")",
+    "tipo_cliente_selector": "combobox \"Tipo de cliente\" -> opción \"PERSONA FISICA\"",
+    "privacy_checkbox": "checkbox: Reconozco que he tenido a mi disposición el Aviso de Privacidad... (marcado por defecto)",
+    "curp_selector": "textbox bajo heading \"Ingresa tu CURP\"",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "captcha_note": "Tras llenar el formulario aparece un slider 'Verificación de seguridad - Desliza para completar el puzzle'.",
+    "requires_manual_captcha": true,
+    "negative_text": "Sin líneas vinculadas (confirmado manualmente por el usuario en otro navegador)"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

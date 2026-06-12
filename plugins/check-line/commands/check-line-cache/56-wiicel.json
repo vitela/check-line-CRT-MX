@@ -1,0 +1,9 @@
+{
+  "name": "Wiicel",
+  "url": "https://wiicel.com/",
+  "method": "redirect",
+  "redirect_to": "https://rnu.altanredes.com/consulta",
+  "note": "El sitio enlaza 'Registra tu Línea' a rnu.altanredes.com/wiicel/vinculatulinea (flujo de vinculación, no consulta). La consulta de líneas vinculadas se realiza en rnu.altanredes.com/consulta, la misma plataforma compartida de Altán/Red Compartida usada por Altán (01), Bait (08) y Red Potencia (42/43). Mismo resultado: NEGATIVA para este CURP.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

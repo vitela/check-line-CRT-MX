@@ -1,0 +1,17 @@
+{
+  "name": "Inxel",
+  "url": "https://inxel.mx/consulta-vinculacion",
+  "method": "form",
+  "form": {
+    "tipo_selector": "button:has-text(\"Persona física\") (seleccionado por defecto)",
+    "curp_selector": "textbox[placeholder=\"CUSR850120HOCRLN05\"]",
+    "captcha_note": "Cloudflare Turnstile ('Verifique que es un ser humano'). El agente NO debe resolverlo. ADEMAS: la política anti-bot de esta página detecta el llenado automatizado del campo CURP y bloquea el formulario (el tab quedó inutilizable tras rellenar el CURP vía automatización).",
+    "requires_manual_captcha": true,
+    "requires_manual_full_form": true,
+    "recommendation": "El usuario debe llenar TODO el formulario manualmente (no solo el captcha) en un navegador normal, ya que el autofill del CURP es detectado como bot.",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "negative_text": "Sin líneas vinculadas (confirmado manualmente por el usuario)"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

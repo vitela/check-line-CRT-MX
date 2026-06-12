@@ -1,0 +1,17 @@
+{
+  "name": "Link Móvil",
+  "url": "https://movil.linkteconectamos.com/consultar-vinculacion/",
+  "method": "form",
+  "form": {
+    "iframe_url": "https://core.newww.mx/consulta-vinculacion/",
+    "curp_selector": "textbox[placeholder=\"Ej: GARC850101HDFRRL09\"]",
+    "checkbox_selector": "checkbox: He leído y acepto los Términos y Condiciones.",
+    "submit_selector": "button:has-text(\"BUSCAR MIS LÍNEAS\")",
+    "result_type": "dialog modal con título 'Error'",
+    "negative_text": "No se encontraron registros para esta CURP.",
+    "captcha": "ninguno detectado",
+    "note": "Plataforma compartida core.newww.mx (TALENTO NET S. de R.L. de C.V.), usada también por Newww (35), RedAguila (41) e IPB (16 ya cubierto por internetbienestarmex.com, verificar si coincide)."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

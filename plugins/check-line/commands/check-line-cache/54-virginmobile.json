@@ -1,0 +1,14 @@
+{
+  "name": "Virgin Mobile",
+  "url": "https://virginmobile.mx/v1/consultatulinea",
+  "method": "form",
+  "form": {
+    "curp_selector": "textbox \"CURP\"",
+    "submit_selector": "button:has-text(\"Consultar\") (deshabilitado hasta llenar CURP)",
+    "result_selector": "heading:has-text(\"Sin líneas registradas\")",
+    "negative_text": "Actualmente no tienes ninguna línea registrada a tu nombre.",
+    "captcha": "reCAPTCHA badge presente (IframePresentational) pero no bloqueó el envío."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

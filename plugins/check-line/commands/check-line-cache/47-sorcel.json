@@ -1,0 +1,14 @@
+{
+  "name": "Sorcel",
+  "url": "https://www.soriup.mx/consultavinculacion",
+  "method": "form",
+  "form": {
+    "curp_selector": "textbox[placeholder=\" Escribe el RFC o CURP del titular de la línea CONTINUAR\"]",
+    "submit_selector": "button:has-text(\"CONTINUAR\")",
+    "result_page": "https://www.soriup.mx/consultaR.asp (heading muestra el CURP consultado)",
+    "negative_text": "No hay registros para esa RFC/CURP",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

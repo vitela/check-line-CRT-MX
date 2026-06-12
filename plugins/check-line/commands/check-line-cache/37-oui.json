@@ -1,0 +1,16 @@
+{
+  "name": "OUI",
+  "url": "https://vinculatulinea.com/oui/welcome",
+  "method": "form",
+  "form": {
+    "entry_button": "button:has-text(\"Consulta de líneas\") (navega a /oui/my-lines)",
+    "regimen_selector": "combobox[name=\"Regimen fiscal\"] -> \"Persona Física\"",
+    "curp_selector": "textbox[name=\"CURP o Pasaporte\"]",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "negative_text": "La información que ingresaste no cuenta con líneas asociadas",
+    "captcha": "ninguno detectado",
+    "note": "Mismo template vinculatulinea.com (Portal de Registro) que Freedompop (20), aquí con slug 'oui'."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

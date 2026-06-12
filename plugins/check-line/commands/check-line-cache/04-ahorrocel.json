@@ -1,0 +1,17 @@
+{
+  "name": "AhorroCel",
+  "url": "https://vinculatulinea.com/Ahorrocel",
+  "method": "form",
+  "form": {
+    "note": "La URL https://vinculatulinea.com/<marca> redirige siempre a https://vinculatulinea.com/freedompop/welcome y /my-lines, sin importar la marca solicitada. Puede ser plataforma compartida (vinculatulinea.com) usada por varias marcas (AhorroCel, Chedraui Movil, Freedompop, OUI, Oxxocel, Uber Cel, Yobi Telecom) o un bug del router que siempre cae en 'freedompop'. Verificar al llegar a esas plataformas si el resultado/flujo es idéntico para reusar.",
+    "consulta_button_selector": "button:has-text(\"Consulta de líneas\")",
+    "regimen_selector": "combobox[name=\"Regimen fiscal\"] -> 'Persona Física'",
+    "curp_selector": "textbox[name=\"CURP o Pasaporte\"]",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "result_selector": "alert[live=\"assertive\"]",
+    "negative_text": "La información que ingresaste no cuenta con líneas asociadas",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

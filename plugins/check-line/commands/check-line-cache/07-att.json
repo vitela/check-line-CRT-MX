@@ -1,0 +1,8 @@
+{
+  "name": "AT&T/Unefon/WIM",
+  "url": "https://att.com.mx/controlpersonal",
+  "method": "blocked",
+  "blocked_reason": "Tiene un slider anti-bot ('deslizar el botón hasta el número X') que dejó la página congelada/sin responder a interacción del usuario. No se pudo completar.",
+  "last_checked": "2026-06-11",
+  "last_status": "broken"
+}

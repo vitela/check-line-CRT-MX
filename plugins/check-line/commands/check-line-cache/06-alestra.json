@@ -1,0 +1,8 @@
+{
+  "name": "Alestra móvil",
+  "url": "https://vinculatulinea.mx/alestra-movil/vinculacion",
+  "method": "blocked",
+  "blocked_reason": "Requiere login (RFC + usuario + contraseña). El portal está orientado a Personas Morales/RFC, no ofrece consulta pública por CURP de persona física.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

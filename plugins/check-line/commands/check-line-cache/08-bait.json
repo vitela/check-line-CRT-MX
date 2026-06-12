@@ -1,0 +1,9 @@
+{
+  "name": "Bait",
+  "url": "https://btz.mx/consultaregistro",
+  "method": "redirect",
+  "redirect_to": "https://rnu.altanredes.com/consulta",
+  "note": "Redirige a la plataforma de Red Compartida/Altán (ver 01-altan.json). Usa ese mismo resultado/proceso, no requiere consulta separada.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

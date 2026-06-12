@@ -1,0 +1,15 @@
+{
+  "name": "Redphone",
+  "url": "https://vinculacion.redphone.com.mx/consulta",
+  "method": "form",
+  "form": {
+    "curp_selector": "textbox[name=\"Identificador\"]",
+    "submit_selector": "button:has-text(\"Consultar\")",
+    "result_selector": "heading:has-text(\"Resultados\")",
+    "negative_text": "No se encontró una vinculación para tu línea.",
+    "captcha": "Badge de reCAPTCHA visible pero no bloqueó el envío del formulario.",
+    "note": "Mismo template 'Affiliation' que ALLCE (05), Celsfi (13), Mi móvil (30) y MoSi (34). No relacionado con Redphone Koonol (44, portal roto)."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

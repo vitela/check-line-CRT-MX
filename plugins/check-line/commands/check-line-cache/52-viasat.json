@@ -1,0 +1,15 @@
+{
+  "name": "Viasat",
+  "url": "https://viasatprepago.com.mx/vinculatulinea/",
+  "method": "form",
+  "form": {
+    "tab_selector": "tab:has-text(\"Consulta vinculación\")",
+    "curp_selector": "form textbox \"CURP\"",
+    "submit_selector": "button:has-text(\"Enviar\")",
+    "result_selector": "text:has-text(\"Resultado de la búsqueda:\")",
+    "negative_text": "No se encontraron números Viasat vinculados",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Dalefon/Internet para el Bienestar (IPB)",
+  "url": "https://www.internetbienestarmex.com/vinculatulinea",
+  "method": "form",
+  "form": {
+    "radio_selector": "radio:has-text(\"Persona física\") (checked by default)",
+    "curp_selector": "textbox[name=\"CURP o Pasaporte\"]",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "result_selector": "heading:has-text(\"Gestiona la vinculación de tus líneas\")",
+    "negative_text": "No cuentas con líneas asociadas al CURP:",
+    "captcha": "Badge de reCAPTCHA visible pero no bloqueó el envío del formulario."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

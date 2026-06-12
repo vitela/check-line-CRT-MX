@@ -1,0 +1,8 @@
+{
+  "name": "Izzi",
+  "url": "https://www.izzi.mx/login",
+  "method": "blocked",
+  "blocked_reason": "Es un portal de login de clientes (correo/contraseña), no ofrece consulta pública por CURP.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

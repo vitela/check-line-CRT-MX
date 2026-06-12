@@ -1,0 +1,17 @@
+{
+  "name": "Grupo Bitelit",
+  "url": "https://rnu.grupobitelit.com/",
+  "method": "form",
+  "form": {
+    "entry_link": "link:has-text(\"Consultar estado de línea\") -> navega a /mx/line-status",
+    "tipo_selector": "combobox[name=\"Identificador\"] -> 'CURP'",
+    "curp_selector": "textbox[name=\"CURP\"] (aparece tras seleccionar 'CURP' en el combobox)",
+    "challenge_note": "Pregunta matemática simple ('¿Cuánto es X + Y?') cambia en cada intento, no es un CAPTCHA visual. Responder con el resultado numérico en textbox[name=\"Respuesta del desafío\"].",
+    "submit_selector": "button:has-text(\"Consultar líneas\")",
+    "result_selector": "text:has-text(\"RESULTADO\")",
+    "negative_text": "0 líneas vinculadas encontradas para este CURP. / No se encontraron líneas móviles vinculadas para este identificador.",
+    "captcha": "ninguno visual; solo desafío matemático textual"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

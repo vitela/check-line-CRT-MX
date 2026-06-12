@@ -1,0 +1,17 @@
+{
+  "name": "Jamachulel Móvil",
+  "url": "https://www.jamachulelmovil.com/consulta-vinculacion",
+  "method": "form",
+  "form": {
+    "curp_selector": "textbox[placeholder=\"CUSR850120HOCRLN05\"]",
+    "captcha_note": "Cloudflare Turnstile ('Verifique que es un ser humano'). El agente NO debe resolverlo ni rellenar el CURP automatizadamente: la política anti-bot bloquea el tab (igual que Inxel, 23-inxel.json).",
+    "requires_manual_captcha": true,
+    "requires_manual_full_form": true,
+    "recommendation": "El usuario debe llenar TODO el formulario manualmente en un navegador normal (no automatizado).",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "negative_text": "Sin líneas registradas (confirmado manualmente por el usuario en otro navegador)",
+    "note": "Mismo template que Inxel (23) e Igou/Infynit no aplica aquí porque sí pide CURP directamente."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

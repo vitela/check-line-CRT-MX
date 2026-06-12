@@ -1,0 +1,16 @@
+{
+  "name": "Yobi Telecom",
+  "url": "https://vinculatulinea.com/YobiTelecom",
+  "method": "form",
+  "form": {
+    "note": "Plataforma compartida vinculatulinea.com/yobitelecom/my-lines (ver 04-ahorrocel.json), pero a diferencia de AhorroCel/Freedompop/OUI/OXXOCEL/UberCel, esta marca SÍ permite completar la consulta sin redirigir a freedompop.",
+    "regimen_selector": "combobox[name=\"Regimen fiscal\"] -> 'Persona Física'",
+    "curp_selector": "textbox[name=\"CURP o Pasaporte\"]",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "result_selector": "alert[live=\"assertive\"]",
+    "negative_text": "La información que ingresaste no cuenta con líneas asociadas",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

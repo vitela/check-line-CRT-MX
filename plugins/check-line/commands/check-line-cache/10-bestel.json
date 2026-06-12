@@ -1,0 +1,8 @@
+{
+  "name": "Bestel/Cablecom",
+  "url": "https://facturacion.bestel.com.mx/",
+  "method": "blocked",
+  "blocked_reason": "Es un portal de login de clientes (usuario/contraseña), no ofrece consulta pública por CURP.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

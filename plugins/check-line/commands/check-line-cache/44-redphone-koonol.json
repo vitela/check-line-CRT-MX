@@ -1,0 +1,8 @@
+{
+  "name": "Redphone Koonol",
+  "url": "https://redphone.vinculacion.koonolmexico.com/consulta",
+  "method": "blocked",
+  "blocked_reason": "La URL /consulta redirige a /session/new (pantalla de login) con el mensaje 'No se encontró un operador válido para este dominio.' No hay consulta pública disponible; portal mal configurado.",
+  "last_checked": "2026-06-11",
+  "last_status": "broken"
+}

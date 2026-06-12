@@ -1,0 +1,19 @@
+{
+  "name": "Red Compartida / Altán (rnu.altanredes.com) - aplica a ~74 marcas",
+  "url": "https://rnu.altanredes.com/consulta",
+  "method": "form",
+  "form": {
+    "person_type_selector": "button:has-text(\"Persona física Residente o extranjero\")",
+    "citizenship_selector": "button:has-text(\"Ciudadano mexicano Usará CURP.\")",
+    "curp_selector": "textbox[name=\"CURP\"]",
+    "terms_checkbox_selector": "checkbox[name=\"Acepto los Términos y Condiciones\"]",
+    "privacy_checkbox_selector": "checkbox[name=\"Acepto el Aviso de Privacidad\"]",
+    "captcha_note": "Aparece un botón 'Click to verify you're a human' (cap.js) DESPUES de llenar CURP y marcar los checkboxes. El agente NO debe hacer click en él: debe pedir al usuario que lo resuelva manualmente y envíe 'Buscar'.",
+    "requires_manual_captcha": true,
+    "submit_selector": "button:has-text(\"Buscar\")",
+    "result_selector": "text=\"No se encontraron líneas\" | text que muestre lista de líneas",
+    "negative_text": "No se encontraron líneas"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

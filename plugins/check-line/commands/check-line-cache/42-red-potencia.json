@@ -1,0 +1,9 @@
+{
+  "name": "Red Potencia",
+  "url": "https://redpotencia.net/lineasvinculadas",
+  "method": "redirect",
+  "redirect_to": "https://rnu.altanredes.com/consulta",
+  "note": "El enlace 'Consultar mis líneas' va a rnu.altanredes.com/consulta, la misma plataforma compartida de Altán/Red Compartida usada por Altán (01) y Bait (08). Mismo resultado: NEGATIVA para este CURP.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

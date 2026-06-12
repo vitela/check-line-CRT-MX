@@ -1,0 +1,15 @@
+{
+  "name": "Exis",
+  "url": "https://www.exis.mx/#/gestionatulinea",
+  "method": "form",
+  "form": {
+    "iframe_url": "https://erebus.vadsa-mx.com/gestionatulinea",
+    "curp_selector": "textbox[placeholder=\"Ej. ABCD900101HDFXXX00\"]",
+    "submit_selector": "button:has-text(\"Consultar líneas\")",
+    "result_selector": "heading:has-text(\"Líneas vinculadas\")",
+    "negative_text": "No encontramos líneas asociadas a ese identificador",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

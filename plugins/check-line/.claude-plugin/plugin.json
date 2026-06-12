@@ -1,0 +1,8 @@
+{
+  "name": "check-line",
+  "description": "Consulta en todas las plataformas de vinculación de las compañías telefónicas listadas por la CRT (México) si existen líneas registradas a una CURP dada.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vyzrax"
+  }
+}

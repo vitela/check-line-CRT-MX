@@ -1,0 +1,9 @@
+{
+  "name": "Chedraui Móvil",
+  "url": "https://vinculatulinea.com/Chedrauimovil",
+  "method": "redirect",
+  "redirect_to": "https://vinculatulinea.com/freedompop/welcome",
+  "note": "Plataforma compartida vinculatulinea.com (ver 04-ahorrocel.json). Mismo flujo y resultado.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

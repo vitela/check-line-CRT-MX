@@ -1,0 +1,8 @@
+{
+  "name": "Yu Movil",
+  "url": "https://www.yumovil.com.mx/",
+  "method": "blocked",
+  "blocked_reason": "No se encontró una página pública de consulta de vinculación por CURP. El botón 'Iniciar sesión' lleva a un portal de login (correo/contraseña) sin opción de consulta pública. El botón 'Vincula Tu Línea' abre un modal de 'Solicitud de Portabilidad' (nombre, correo, número actual, operador, NIP, identificación oficial) que no es una consulta de líneas vinculadas por CURP.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Viral Cel",
+  "url": "https://www.viralcel.com/vinculacion",
+  "method": "blocked",
+  "blocked_reason": "La página de vinculación solo describe la obligación regulatoria y menciona una 'Plataforma de Gestión de Líneas Telefónicas Móviles' sin proporcionar un enlace o formulario de consulta pública por CURP. La ruta directa /mi-linea devuelve error 403.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

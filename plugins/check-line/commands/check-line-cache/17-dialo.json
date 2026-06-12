@@ -1,0 +1,18 @@
+{
+  "name": "Dialo",
+  "url": "https://dialo.mx/vinculatulinea",
+  "method": "form",
+  "form": {
+    "privacy_dialog_button": "button:has-text(\"Aceptar\") (modal de Aviso de Privacidad, debe aceptarse antes de continuar)",
+    "consultar_button_selector": "button:has-text(\"Consultar\") (en pantalla principal, navega a consulta.html)",
+    "tab_selector": "tab:has-text(\"RFC / CURP\") (seleccionado por defecto)",
+    "curp_selector": "textbox[name=\"RFC / CURP / ID\"]",
+    "email_selector": "textbox[name=\"Correo electrónico\"] (requerido, se usó el correo del usuario)",
+    "submit_selector": "button:has-text(\"Consultar\")",
+    "result_type": "alert/dialog del navegador (no es texto en la página)",
+    "negative_text": "La información proporcionada es incorrecta, o no se ha iniciado un proceso de vinculación o desvinculación. Le sugerimos verificar los datos e intentarlo de nuevo.",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

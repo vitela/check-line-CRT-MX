@@ -1,0 +1,17 @@
+{
+  "name": "Dua/Fedego!/Flash Mobile",
+  "url": "https://consulta.logisticaacn.mx/",
+  "method": "form",
+  "form": {
+    "curp_selector": "textbox[name=\"Ingresa tu CURP y/o RFC\"]",
+    "captcha_note": "CAPTCHA de imagen con texto (código alfabético, ej. 'PMTNUI'). El agente NO debe resolverlo: debe pedir al usuario que lo ingrese manualmente.",
+    "requires_manual_captcha": true,
+    "checkbox_selectors": ["checkbox: Acepto los Términos y Condiciones", "checkbox: Acepto el Aviso de Privacidad"],
+    "captcha_input_selector": "textbox[name=\"Ingrese el código de la imagen\"]",
+    "submit_selector": "button:has-text(\"Buscar\")",
+    "result_type": "toast/notificación",
+    "negative_text": "Toast indicando que no hay líneas registradas"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

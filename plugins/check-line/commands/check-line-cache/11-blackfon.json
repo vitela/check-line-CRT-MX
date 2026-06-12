@@ -1,0 +1,16 @@
+{
+  "name": "BlackFon",
+  "url": "https://registro.blackfon.mx/consulta",
+  "method": "form",
+  "form": {
+    "consulta_button_selector": "button:has-text(\"Consulta\")",
+    "tipo_selector": "combobox[name=\"Tipo de consulta\"] -> 'CURP'",
+    "curp_selector": "textbox[name=\"Dato a consultar\"]",
+    "submit_selector": "button:has-text(\"Consultar\")",
+    "result_selector": "heading:has-text(\"Elementos no encontrados\") or results list",
+    "negative_text": "Elementos no encontrados",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

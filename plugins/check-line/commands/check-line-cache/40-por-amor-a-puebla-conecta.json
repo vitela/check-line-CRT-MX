@@ -1,0 +1,17 @@
+{
+  "name": "Por Amor a Puebla Conecta",
+  "url": "https://www.poramorapueblaconecta.com/consulta-vinculacion",
+  "method": "form",
+  "form": {
+    "curp_selector": "textbox[placeholder=\"CUSR850120HOCRLN05\"]",
+    "captcha_note": "Cloudflare Turnstile ('Verifique que es un ser humano'). El agente NO debe resolverlo ni rellenar el CURP automatizadamente.",
+    "requires_manual_captcha": true,
+    "requires_manual_full_form": true,
+    "recommendation": "El usuario debe llenar TODO el formulario manualmente en un navegador normal (no automatizado).",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "negative_text": "Sin líneas vinculadas (confirmado manualmente por el usuario en otro navegador)",
+    "note": "Plataforma sobre red Altán (logo Altán visible), pero con su propio formulario y Cloudflare Turnstile (distinto de rnu.altanredes.com)."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

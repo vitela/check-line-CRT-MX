@@ -1,0 +1,15 @@
+{
+  "name": "MoBig/Internet para el Bienestar",
+  "url": "https://femaseisa.com/vinculatulinea/consulta-curp",
+  "method": "form",
+  "form": {
+    "curp_selector": "textbox[placeholder=\"CURP* o RFC**\"]",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "result_selector": "heading:has-text(\"Resultado\")",
+    "negative_text": "No se encontraron números vinculados. / No hay números vinculados.",
+    "captcha": "ninguno detectado",
+    "note": "Mismo template que MoBig (32), sin diálogo de cookies."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

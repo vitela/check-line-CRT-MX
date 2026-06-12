@@ -1,0 +1,8 @@
+{
+  "name": "Nextor Móvil",
+  "url": "https://vinculacion.nextormovil.mx/",
+  "method": "blocked",
+  "blocked_reason": "El portal solo ofrece un flujo de VINCULACIÓN (registro) de líneas con INE/Pasaporte + videoselfie de prueba de vida + reCAPTCHA. No existe ninguna opción de 'consulta de líneas vinculadas' por CURP (se verificó que la palabra 'consulta' no aparece en el HTML de la página).",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

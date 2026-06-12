@@ -1,0 +1,15 @@
+{
+  "name": "Dalefon",
+  "url": "https://www.dalefon.mx/vinculatulinea/",
+  "method": "form",
+  "form": {
+    "radio_selector": "radio:has-text(\"Mexicanos (CURP)\") (checked by default)",
+    "curp_selector": "textbox[name=\"Ingresa tu CURP\"]",
+    "submit_selector": "button:has-text(\"Continuar\") (en el segundo formulario, 'Consulta líneas vinculadas')",
+    "result_selector": "heading:has-text(\"Gestiona la vinculación de tus líneas\")",
+    "negative_text": "No cuentas con líneas asociadas al CURP o Pasaporte:",
+    "captcha": "Hay un badge de reCAPTCHA visible pero no bloqueó el envío del formulario; no se requirió interacción manual."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

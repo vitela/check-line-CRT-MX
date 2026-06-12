@@ -1,0 +1,15 @@
+{
+  "name": "MoBig",
+  "url": "https://mobig.mx/vinculatulinea/consulta-curp",
+  "method": "form",
+  "form": {
+    "cookie_dialog_button": "button:has-text(\"Lo entiendo\") (aceptar cookies antes de continuar)",
+    "curp_selector": "textbox[placeholder=\"Ingresa tu CURP o RFC\"]",
+    "submit_selector": "button:has-text(\"Continuar\")",
+    "result_selector": "heading:has-text(\"Resultado\")",
+    "negative_text": "Búsqueda de líneas exitosa / No hay números vinculados.",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

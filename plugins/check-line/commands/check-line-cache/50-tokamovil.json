@@ -1,0 +1,17 @@
+{
+  "name": "Tokamóvil",
+  "url": "https://tokamovil.mx/cumplimiento/consulta-vinculacion/",
+  "method": "form",
+  "form": {
+    "popup_close": "Close popup (overlay inicial que debe cerrarse antes de usar el formulario)",
+    "tipo_persona_selector": "combobox \"Tipo de persona\" -> \"Física\" (valor por defecto)",
+    "curp_selector": "textbox \"CURP\"",
+    "email_selector": "textbox \"Ingrese correo electrónico que registró en la vinculación\" (required)",
+    "submit_selector": "button:has-text(\"Enviar\")",
+    "result_selector": "generic[live=polite] dentro del form",
+    "captcha": "ninguno detectado",
+    "note": "La consulta requiere CURP + correo electrónico registrado en la vinculación. Incluso proporcionando un correo real del usuario, el resultado mostrado es '*Verifica tus datos ingresados o asegurate que los datos ingresados correspondan a los de tu vinculación.' (inconcluso, no distingue entre CURP sin vinculación y correo que no coincide con el registrado)."
+  },
+  "last_checked": "2026-06-12",
+  "last_status": "inconclusive"
+}

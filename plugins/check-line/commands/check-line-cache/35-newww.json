@@ -1,0 +1,17 @@
+{
+  "name": "Newww",
+  "url": "https://consultavinculacion.newww.mx/",
+  "method": "form",
+  "form": {
+    "iframe_url": "https://core.newww.mx/consulta-vinculacion/?brand=nw",
+    "curp_selector": "textbox[placeholder=\"Ej: GARC850101HDFRRL09\"]",
+    "checkbox_selector": "checkbox: He leído y acepto los Términos y Condiciones.",
+    "submit_selector": "button:has-text(\"BUSCAR MIS LÍNEAS\")",
+    "result_type": "dialog modal con título 'Error'",
+    "negative_text": "No se encontraron registros para esta CURP.",
+    "captcha": "ninguno detectado",
+    "note": "Mismo template core.newww.mx (TALENTO NET S. de R.L. de C.V.) que Link Móvil (28), aquí con brand=nw."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

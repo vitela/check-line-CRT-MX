@@ -1,0 +1,17 @@
+{
+  "name": "Mirlo",
+  "url": "https://mirlo.com/vinculatulinea",
+  "method": "form",
+  "form": {
+    "note": "La URL del skill (https://mirlo.com/vincularlinea/consulta) da 404. La página correcta es https://mirlo.com/vinculatulinea.",
+    "open_modal_button": "button:has-text(\"Ver líneas vinculadas\")",
+    "tipo_consulta_selector": "button:has-text(\"CURP (Personas físicas)\") (seleccionado por defecto)",
+    "curp_selector": "textbox[placeholder=\"PEGJ850101HDFRRL09\"]",
+    "submit_selector": "button:has-text(\"Consultar\")",
+    "result_selector": "heading:has-text(\"No se encontraron líneas\")",
+    "negative_text": "No hay líneas telefónicas vinculadas al CURP: <curp>",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

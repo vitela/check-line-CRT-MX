@@ -1,0 +1,16 @@
+{
+  "name": "Beneleit Móvil",
+  "url": "https://beneleit.mx/consultalineas",
+  "method": "form",
+  "form": {
+    "iframe": "https://core.beneleit.talentonet.com/consulta-vinculacion/",
+    "curp_selector": "textbox[placeholder=\"Ej: GARC850101HDFRRL09\"]",
+    "checkbox_selector": "checkbox:has-text(\"Términos y Condiciones\")",
+    "submit_selector": "button:has-text(\"BUSCAR MIS LÍNEAS\")",
+    "result_selector": "dialog[aria-label=\"Error\"] or success dialog",
+    "negative_text": "No se encontraron registros para esta CURP.",
+    "captcha": "ninguno detectado"
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

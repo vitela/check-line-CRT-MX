@@ -1,0 +1,8 @@
+{
+  "name": "Igou Telecom",
+  "url": "https://vinculacion.igou.mx/",
+  "method": "blocked",
+  "blocked_reason": "El flujo principal solo permite consultar por número de línea (MSISDN de 10 dígitos), no por CURP. La única opción con CURP es 'Ejercer Derechos ARCO' -> 'Acceso', que es una solicitud formal con plazo de resolución de 20 días hábiles (LFPDPPP), no una consulta instantánea.",
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

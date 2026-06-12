@@ -1,0 +1,14 @@
+{
+  "name": "Oxio",
+  "url": "https://verificar.oxiomobile.com/consultatuslineas",
+  "method": "form",
+  "form": {
+    "curp_selector": "textbox (único campo, label 'Clave Única de Registro de Población (CURP)')",
+    "submit_selector": "button:has-text(\"Buscar\")",
+    "result_selector": "heading:has-text(\"No se encontraron líneas\")",
+    "negative_text": "No se encontraron líneas",
+    "captcha": "Badge de reCAPTCHA visible (apareció tras enviar) pero no bloqueó el resultado."
+  },
+  "last_checked": "2026-06-11",
+  "last_status": "ok"
+}

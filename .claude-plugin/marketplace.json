@@ -1,0 +1,13 @@
+{
+  "name": "check-line-crt-mx",
+  "owner": {
+    "name": "Vyzrax"
+  },
+  "plugins": [
+    {
+      "name": "check-line",
+      "source": "./plugins/check-line",
+      "description": "Consulta líneas telefónicas registradas a una CURP en las plataformas de vinculación de la CRT (México)"
+    }
+  ]
+}
